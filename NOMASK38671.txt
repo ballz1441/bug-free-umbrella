@@ -1,0 +1,3 @@
+Login Page: https://td-frontend.vercel.app
+Admin Panel: https://td-frontend.vercel.app/admin.html
+Backend API: https://td-login-backend.onrender.com
